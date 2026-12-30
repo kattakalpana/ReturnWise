@@ -1,6 +1,6 @@
-**# ReturnWise – Project Requirements**
+## ReturnWise – Project Requirements
 
-**## 1. Problem Statement**
+## 1. Problem Statement
 1. People forget product return/exchange dates?
 2. Don't remeber warrenty expiry dates?
 3. Struggle to fing old invoice details?
@@ -10,14 +10,14 @@
 **ReturnWise** aims to solve these problems by providing a centralized platform where users can manage their purchases, store invoices, track return deadlines, monitor warranties and keep track of refunds. 
 
 
-**## 2. Target Users** - Who will use Return wise?
+## 2. Target Users - Who will use Return wise?
 **1. Frequently online shoppers:** need to track multiple return deadlines
 **2. Electronic and home appliances buyers:** need to manage product warranties and invoices
 **3. Customer purchasing from multiple retailers:** need to maintain purchase information from different stores in one place
 **4. Organize purchase invoice and warranty details:** need to maintain records of invoices, warranties and refunds for future reference
 
 
-**## 3. Problems Faced by Users**- What difficulties do they face
+## 3. Problems Faced by Users**- What difficulties do they face
 **Problem**                         **Example**
 **1. Forgotten deadlines**           User missed the return window
 **2. Last invoice**                  User can't find the invoice for warranty claim
@@ -26,7 +26,7 @@
 **5. Scattered information**         Purchase details are spread across diff platforms
 
 
-**## 4. Core Features**
+## 4. Core Features
 **1. User registration and login:** Allow users to create accounts and securely access the application.
 **2. Purchase registration:** Allow users to add and manage thei purchase details.
 **3. Invoice storage:** Allow users to upload and access purchase invoices.
@@ -36,8 +36,8 @@
 **7. Purchase history:** Display all registered purchases and their related information.
 
 
-**## 5. Version 1.0 Scope**
-**### 5.1 Features Included**
+## 5. Version 1.0 Scope
+**5.1 Features Included**
 1. User registration and login
 2. Add view, update and delete purchases
 3. Store purchase details such as product name, price, seller and purchase date.
@@ -47,7 +47,7 @@
 7. Record and update refund statuses
 8. View purchase history
 
-**### 5.2 Features Excluded**
+**5.2 Features Excluded**
 The following features will not be included in the intial release, can be considered for future versions: 
 1. Automatic invoice data extraction.
 2. Automatic return-policy detection.
@@ -56,7 +56,7 @@ The following features will not be included in the intial release, can be consid
 5. Hosehold or shared purchase management
 
 
-**## 6. Future Enhancements**
+## 6. Future Enhancements
 **1. OCR- based invoice data extraction:** Automatically extract product and purchase details from uploaded invoices.
 **2. Automatic return-policy detection:** Identify applicable return polices based on retailer and product information.
 **3. Automated warranty remainders:** Notify users before theri product warranties expire.
@@ -82,9 +82,7 @@ The following technologies will be used to develop ReturnWise.
 | Frontend (planned) | React | Build the user interface |
 
 ### Architecture
-
 ReturnWise will follow a layered architecture to maintain separation of concerns:
-
 - **API Layer:** Handles HTTPs requests and responses.
 - **Application Layer:** Contains business logic and application services.
 - **Domain Layer:** Contains core entities and business rules.
@@ -98,7 +96,7 @@ ReturnWise will follow a layered architecture to maintain separation of concerns
 - Use Git for version control and feature-based development.
 
 
-**## 8. Non-Functional Requirements**
+## 8. Non-Functional Requirements
 **1. Security:** User authentication and password storage must be secure.
 **2. Authorization:** Users must only be able to access their own purchase information.
 **3. Validation:** Invalid or incomplete input must be handled appropriately.
